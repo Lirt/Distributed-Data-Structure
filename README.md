@@ -1,24 +1,29 @@
-#Distributed Data Structure - Distributed Queue
-##Dependencies:
+# Distributed Data Structure - Distributed Queue
+
+## Dependencies:
+
 * gcc 4.9 =<
 * MPI compiler and library. Tested with MPICH
 * git
 * gsl and gsl-devel library
 
-##Fedora 23 Installation:
+## Fedora 23 Installation:
+
 ```bash
 dnf install -y git mpich mpich-devel gcc gsl gsl-devel
 module load mpi/mpich-x86_64
 git clone https://github.com/Lirt/Distributed-Data-Structure.git
 ```
 
-##Build:
+## Build:
+
 ```bash
 make install
 make all
 ```
 
-##Test:
+## Test:
+
 ```bash
 bin/queue_tester_sequential -q 1 -a 10000000
 bin/queue_tester_insert_performance -q 1 -a 10000000
